@@ -1,0 +1,14 @@
+{
+  "access_mode": "private",
+  "approved_users": {},
+  "pending_users": {
+    "8030682047": {
+      "username": "Lmf0611",
+      "name": "LMF"
+    }
+  },
+  "blocked_users": {},
+  "part_size_mb": 45,
+  "ai_modes": {},
+  "audio_mode": "texto"
+}
